@@ -10,7 +10,7 @@ void linear(int x) {
     
     for(int i = 0; i < n; i++) {
         if(arr[i] == x) {
-            cout << "\nElement " << arr[i] << " found at Position " << i + 1 << ".";
+            cout << "\nElement " << arr[i] << " found at Position " << i + 1 << " .";
             found = true;
             break; // as soon as element is found loop exits
         }
