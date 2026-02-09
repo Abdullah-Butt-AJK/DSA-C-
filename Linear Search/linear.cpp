@@ -4,14 +4,22 @@ using namespace std;
 int *arr;
 int n,e;
 
-void linear(int x){
-    cout<<("\nSearching....");
-    for(int i = 0 ; i < n ; i++){
-        if(arr[i]==x){
-            cout<<"\nElement"<<arr[i]<<" found at Position "<<i+1 <<".";
+void linear(int x) {
+    bool found = false;
+    cout << "\nSearching....";
+    
+    for(int i = 0; i < n; i++) {
+        if(arr[i] == x) {
+            cout << "\nElement " << arr[i] << " found at Position " << i + 1 << ".";
+            found = true;
+            break; // as soon as element is found loop exits
         }
     }
-    cout<<endl;
+
+    if(!found) {
+        cout << "\nElement not found in the array.";
+    }
+    cout << endl;
 }
 
 int main(){
